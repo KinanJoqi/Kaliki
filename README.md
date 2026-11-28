@@ -1,24 +1,26 @@
-# Kaliki
-Its just a helper in Kali Linux whitch you can **edit easy.**
-You can edit the Helper in the file, it is a usefully helper.
-For now on its only for Linux.
-Of course everything is **open source!**
-# Get started
-1. Go to Releases, download the last version and download the zip.
-2. Extract the file:
-<img width="1599" height="832" alt="image" src="https://github.com/user-attachments/assets/3f68f395-3c33-4fe2-a957-f0bddd90241d" />
+# Kaliki — Linux Assistant
 
-3. Click on jarvis.py
-4. Scroll down to this section:
-<img width="1598" height="871" alt="image" src="https://github.com/user-attachments/assets/f25cf2a6-899c-44f4-ab1c-d9de97912f7d" />
+A customizable helper for Kali Linux and other Linux distributions.
 
-5. Now you can edit the commands and so on.
-6. Start the Helper with that command:
-**cd ~/Jarvis && source venv/bin/activate && python3 jarvis.py**
-<img width="1600" height="620" alt="image" src="https://github.com/user-attachments/assets/633c53ed-7c76-41b0-8cb2-18861e072809" />
+## Status
+The [original V.1.0.0 release](https://github.com/KinanJoqi/Kaliki/releases/tag/V.1.0.0) remains available. The source-based CLI below is a new, lightweight starter implementation, not a reconstruction of the original voice assistant.
 
-7. Say "pc" and then the command you have edited in the jarvis.py!
+## Quick start
+Requires Python 3.10+.
 
+```bash
+git clone https://github.com/KinanJoqi/Kaliki.git
+cd Kaliki
+python3 jarvis.py
+python3 -m unittest discover -s tests
+```
 
-# Releases
-I will update the Releases every time.
+Type help, date, system or exit. Commands are explicitly registered in the source; arbitrary shell commands are not executed.
+
+## Roadmap
+- [x] Lightweight CLI starter
+- [ ] Recover and review original release source
+- [ ] Optional voice input with explicit confirmation for sensitive actions
+- [ ] Package and publish a tested release
+
+See [original release instructions](docs/legacy.md).
