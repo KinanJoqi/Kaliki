@@ -16,6 +16,11 @@ jobs:
       - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
         with:
           persist-credentials: false
-      - name: Run project tests
+      - name: Prepare virtual display and Tk
         run: |
-          python3 -m unittest discover -s tests -v
+          if ! /usr/bin/python3 -c 'import tkinter' || ! command -v xvfb-run || ! command -v xauth; then
+            sudo apt-get update -qq
+            sudo apt-get install -y python3-tk xvfb xauth
+          fi
+      - name: Run terminal and window tests
+        run: xvfb-run -a /usr/bin/python3 -m unittest discover -s tests -v

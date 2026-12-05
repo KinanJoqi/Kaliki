@@ -22,7 +22,7 @@ python3 -m monitor --db demo.sqlite --host laptop report --format html > systemb
 
 ## Einstieg
 
-Python 3.10+ genügt.
+Für die Terminalbefehle genügt Python 3.10+.
 
 ```bash
 git clone https://github.com/KinanJoqi/Kaliki.git
@@ -36,7 +36,30 @@ python3 jarvis.py
 | `date` | lokale Uhrzeit mit Zeitzone |
 | `system` | Plattform und Kernel |
 | `status` | Architektur, Speicherplatz und RAM |
+| `gui` | grafisches Fenster für Befehle und Gerätestatus öffnen |
 | `exit` | interaktive Sitzung beenden |
+
+## Grafisches Fenster auf dem Samsung oder einem anderen Android-Gerät
+
+Das Fenster zeigt den Befehlsverlauf im Stil der früheren PC-Oberfläche. Tippe auf **Status**, **Datum** oder **System**. Eigene Befehle kannst du ins Eingabefeld schreiben und mit **Senden** abschicken. Die Spracheingabe gehört zur früheren PC-Version.
+
+Wenn die Android-App **Termux:X11** bereits installiert ist, führe die folgenden Schritte in **Termux** aus. Siehst du noch `kaliki>`, gib zuerst `exit` ein, um zur Shell zurückzukehren.
+
+```bash
+pkg install x11-repo
+pkg install python-tkinter termux-x11-nightly
+```
+
+Wechsle in deinen vorhandenen Kaliki-Projektordner und starte die aktuelle Version:
+
+```bash
+git pull --ff-only
+python jarvis.py gui
+```
+
+Wechsle zur Android-App **Termux:X11**, um das Fenster zu sehen. Kaliki verwendet das gesetzte `DISPLAY`. Ohne diese Variable sucht es unter Termux nach einer Sitzung auf `:1` oder `:0` und startet bei Bedarf eine auf `:1`. Wenn deine Sitzung auf einem anderen Display läuft, gib es explizit an, zum Beispiel mit `DISPLAY=:2 python jarvis.py gui`. Ein Fenstermanager ist optional.
+
+Nach dem Update kannst du das Fenster auch direkt mit `gui` bei `kaliki>` öffnen. Unter Linux mit grafischer Sitzung und installiertem Tk funktioniert `python3 jarvis.py gui` ebenfalls.
 
 ## In Skripten verwenden
 
