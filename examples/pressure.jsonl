@@ -1,0 +1,7 @@
+{"schema":1,"recorded_at":"2026-03-01T10:00:00Z","system":"Linux","architecture":"x86_64","disk":{"total_bytes":10000000,"free_bytes":2600000,"used_bytes":7400000},"memory":{"total_bytes":2000000,"available_bytes":800000}}
+{"schema":1,"recorded_at":"2026-03-01T10:01:00Z","system":"Linux","architecture":"x86_64","disk":{"total_bytes":10000000,"free_bytes":1500000,"used_bytes":8500000},"memory":{"total_bytes":2000000,"available_bytes":240000}}
+{"schema":1,"recorded_at":"2026-03-01T10:02:00Z","system":"Linux","architecture":"x86_64","disk":{"total_bytes":10000000,"free_bytes":1800000,"used_bytes":8200000},"memory":null}
+{"schema":1,"recorded_at":"2026-03-01T10:03:00Z","system":"Linux","architecture":"x86_64","disk":{"total_bytes":10000000,"free_bytes":1200000,"used_bytes":8800000},"memory":{"total_bytes":2000000,"available_bytes":500000}}
+{"schema":1,"recorded_at":"2026-03-01T10:04:00Z","system":"Linux","architecture":"x86_64","disk":{"total_bytes":10000000,"free_bytes":2300000,"used_bytes":7700000},"memory":{"total_bytes":2000000,"available_bytes":520000}}
+{"schema":1,"recorded_at":"2026-03-01T10:05:00Z","system":"Linux","architecture":"x86_64","disk":{"total_bytes":10000000,"free_bytes":1100000,"used_bytes":8900000},"memory":{"total_bytes":2000000,"available_bytes":600000}}
+{"schema":1,"recorded_at":"2026-03-01T10:33:00Z","system":"Linux","architecture":"x86_64","disk":{"total_bytes":10000000,"free_bytes":1200000,"used_bytes":8800000},"memory":{"total_bytes":2000000,"available_bytes":800000}}

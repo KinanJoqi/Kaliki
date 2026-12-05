@@ -2,6 +2,24 @@
 
 Kaliki beantwortet kurze Befehle im Terminal. Der Befehl `status` zeigt den freien Platz auf dem Dateisystem des Arbeitsverzeichnisses und den verfügbaren Arbeitsspeicher. Ein JSON-Modus liefert dieselben Messwerte in Bytes für eigene Skripte.
 
+## Systemmonitor und Messarchiv
+
+Kaliki kann eine Linux-Maschine live beobachten oder eine aufgezeichnete Messreihe untersuchen. CPU- und Netzwerkschnittstellenzähler liefern kurzfristige Raten. Das SQLite-Archiv zeichnet freien Speicherplatz und verfügbaren RAM über die Zeit auf. Die Auswertung trennt Erholung, fehlende Werte und Messlücken.
+
+![Kaliki-Systembericht aus der Beispielmessreihe](docs/preview.png)
+
+```bash
+python3 -m monitor counters --interval 1
+python3 -m monitor --db demo.sqlite --host laptop import examples/pressure.jsonl
+python3 -m monitor --db demo.sqlite --host laptop report --format html > systembericht.html
+```
+
+| Arbeitsablauf | Einstieg |
+| --- | --- |
+| Gerätezustand als JSON erfassen | `python3 jarvis.py status --json` |
+| Messungen importieren, zeitlich filtern und Engpassphasen untersuchen | [Messarchiv](docs/monitor.md) |
+| CPU-Ticks und Bytezähler zwischen zwei Stichproben vergleichen | [Kurzzeitmessung](docs/zaehler.md) |
+
 ## Einstieg
 
 Python 3.10+ genügt.
